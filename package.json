@@ -1,0 +1,33 @@
+{
+  "name": "offlinepdfsafe",
+  "version": "0.1.0",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "scripts": {
+    "copy-pdfjs": "node scripts/copy-pdfjs.mjs",
+    "licenses": "node scripts/write-licenses.mjs",
+    "postinstall": "npm run copy-pdfjs && npm run licenses",
+    "dev": "next dev",
+    "prebuild": "npm run copy-pdfjs && npm run licenses",
+    "build": "next build",
+    "preview": "npx --yes serve@14 out -l 4173",
+    "deploy": "npm run build && npx --yes wrangler@4 deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "lucide-react": "^1.98.0",
+    "next": "^16.5.3",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  }
+}

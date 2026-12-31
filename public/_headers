@@ -1,0 +1,20 @@
+# no-transform stops Cloudflare from injecting its Web Analytics script, which
+# would run regardless of the visitor's cookie choice. It can also turn off
+# compression, so the large script and engine files below opt out of it.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
+
+/_next/static/*
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
+
+/pdfjs/*
+  ! Cache-Control
+  Cache-Control: public, max-age=0, must-revalidate
+
+/pdf.worker.min.mjs
+  ! Cache-Control
+  Cache-Control: public, max-age=31536000, immutable
