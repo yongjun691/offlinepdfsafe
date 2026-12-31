@@ -43,7 +43,12 @@ export function SiteFooter() {
           All processing happens locally in your browser. Always verify the output PDF before sharing. Provided as-is without legal
           warranty.
         </p>
-        <p className="mt-3">{site.name}</p>
+        <p className="mt-3">
+          {site.name} ·{" "}
+          <a href={site.repo} target="_blank" rel="noopener noreferrer" className="underline hover:text-brand-700">
+            Source code (AGPL-3.0)
+          </a>
+        </p>
       </div>
     </footer>
   );

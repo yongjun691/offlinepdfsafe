@@ -5,6 +5,7 @@ export const site = {
   /** No trailing slash. Used for canonical URLs, the sitemap and robots.txt. */
   url: "https://offlinepdfsafe.com",
   email: "contact@offlinepdfsafe.com",
+  repo: "https://github.com/yongjun691/offlinepdfsafe",
   title: "Redact & Merge PDFs Offline",
   description:
     "Permanently redact sensitive information and merge PDFs in your browser. Your files are never uploaded, and it works in airplane mode.",
