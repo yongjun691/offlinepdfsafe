@@ -43,8 +43,9 @@ export default function Page() {
         statistics and don&apos;t use them to identify you.
       </p>
       <p>
-        We also count four actions: opening the sample PDF, downloading a redacted PDF, downloading a merged PDF and clicking our storage
-        recommendation. These events contain no file names or document contents.
+        We also count five actions: opening the sample PDF, downloading a redacted PDF, downloading a merged PDF, clicking our storage
+        recommendation and clicking a link to our sister site, including where on the page that link was. These events contain no file names
+        or document contents.
       </p>
       <p>
         You can change your mind at any time. Open the preferences below or use the Cookie Preferences link in the footer, then choose

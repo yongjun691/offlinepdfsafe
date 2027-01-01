@@ -237,6 +237,7 @@ export const documentPages: PageContent[] = [
         },
       ],
     },
+    showSisterTool: true,
     faqs: [
       {
         question: "Can this tool detect signatures automatically?",

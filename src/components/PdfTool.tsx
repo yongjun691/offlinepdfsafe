@@ -6,6 +6,7 @@ import { MergeTool } from "@/components/MergeTool";
 import { PartnerCard } from "@/components/PartnerCard";
 import { RedactTool } from "@/components/RedactTool";
 import { ShareLink } from "@/components/ShareLink";
+import { SisterDownloadLink } from "@/components/SisterLink";
 import type { ToolTab } from "@/config/pages";
 import { hasAffiliate } from "@/lib/monetization";
 import { prepareOffline } from "@/lib/offline";
@@ -61,6 +62,7 @@ export function PdfTool({ defaultTab }: { defaultTab: ToolTab }) {
       </div>
       {downloaded && <ShareLink />}
       {showPartner && <PartnerCard onDismiss={() => setShowPartner(false)} />}
+      {downloaded && <SisterDownloadLink />}
     </section>
   );
 }

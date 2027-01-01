@@ -4,7 +4,10 @@ export type AnalyticsEvent =
   | "sample_pdf_loaded"
   | "pdf_redacted_downloaded"
   | "pdf_merged_downloaded"
-  | "affiliate_banner_clicked";
+  | "affiliate_banner_clicked"
+  | "sister_tool_clicked";
+
+export type SisterLinkLocation = "footer" | "post_download" | "pseo_callout";
 
 declare global {
   interface Window {
@@ -66,9 +69,14 @@ export function applyAnalyticsConsent() {
   else deleteAnalyticsCookies();
 }
 
-/** Takes an event name only, so file names and document contents can't be sent. */
-export function trackEvent(name: AnalyticsEvent) {
+/**
+ * Takes an event name and, at most, where a sister-site link was clicked, so file
+ * names and document contents can't be sent.
+ */
+export function trackEvent(name: Exclude<AnalyticsEvent, "sister_tool_clicked">): void;
+export function trackEvent(name: "sister_tool_clicked", params: { location: SisterLinkLocation }): void;
+export function trackEvent(name: AnalyticsEvent, params: { location?: SisterLinkLocation } = {}) {
   if (!GA_ID || getConsent() !== "accepted") return;
   applyAnalyticsConsent();
-  window.gtag?.("event", name);
+  window.gtag?.("event", name, params);
 }

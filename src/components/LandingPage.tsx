@@ -2,6 +2,7 @@ import { EyeOff, Image as ImageIcon, MousePointerClick } from "lucide-react";
 import { AdSlot } from "@/components/AdSlot";
 import { FaqSection } from "@/components/FaqSection";
 import { PdfTool } from "@/components/PdfTool";
+import { SisterCallout } from "@/components/SisterLink";
 import { SiteFooter } from "@/components/SiteFooter";
 import { SiteHeader } from "@/components/SiteHeader";
 import { TrustBadges } from "@/components/TrustBadges";
@@ -80,6 +81,8 @@ export function LandingPage({ content }: { content: PageContent }) {
             extracted. Rasterized flattening replaces the page with pixels, so the covered words no longer exist in the file.
           </div>
         </section>
+
+        {content.showSisterTool && <SisterCallout />}
 
         <AdSlot />
 

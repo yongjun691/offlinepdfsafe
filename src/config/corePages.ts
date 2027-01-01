@@ -34,6 +34,7 @@ export const corePages: PageContent[] = [
         },
       ],
     },
+    showSisterTool: true,
     faqs: [
       {
         question: "How do I know the PDF stays on my device?",
@@ -131,6 +132,7 @@ export const corePages: PageContent[] = [
         },
       ],
     },
+    showSisterTool: true,
     faqs: [
       {
         question: "Does merging reduce quality?",

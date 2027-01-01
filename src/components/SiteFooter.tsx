@@ -1,4 +1,5 @@
 import { CookiePreferencesButton } from "@/components/CookiePreferencesButton";
+import { SisterFooterLink } from "@/components/SisterLink";
 import { infoPages } from "@/config/infoPages";
 import { landingPages } from "@/config/pages";
 import { site } from "@/config/site";
@@ -39,6 +40,10 @@ export function SiteFooter() {
             <li><CookiePreferencesButton label="Your Privacy Choices" /></li>
           </LinkGroup>
         </div>
+        <section aria-labelledby="sister-tool" className="mt-8">
+          <h2 id="sister-tool" className="font-semibold text-slate-900">Sister Privacy Tool</h2>
+          <p className="mt-3"><SisterFooterLink /></p>
+        </section>
         <p className="mt-8 max-w-3xl">
           All processing happens locally in your browser. Always verify the output PDF before sharing. Provided as-is without legal
           warranty.

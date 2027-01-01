@@ -23,6 +23,8 @@ export interface PageContent {
   disclaimer?: { title: string; body: string };
   /** Document-specific advice shown between the tool and How it works. */
   guide?: { title: string; sections: { heading: string; body: string }[] };
+  /** Shows the sister-site card between How it works and the FAQ. */
+  showSisterTool?: boolean;
   faqs: Faq[];
 }
 

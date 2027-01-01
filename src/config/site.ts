@@ -10,6 +10,13 @@ export const site = {
   description:
     "Permanently redact sensitive information and merge PDFs in your browser. Your files are never uploaded, and it works in airplane mode.",
   recommendedFileSizeMb: 50,
+  /** Link to it only through src/components/SisterLink.tsx, which adds the click event. */
+  sisterSite: {
+    name: "SafeClauseCheck",
+    shortDescription: "Local Contract & NDA Checker",
+    description: "100% Browser-Local Freelance Contract & NDA Red-Flag Checker",
+    url: "https://safeclausecheck.com?utm_source=offlinepdfsafe&utm_medium=cross_promo&utm_campaign=sister_tool",
+  },
   affiliate: {
     title: "Need end-to-end encrypted storage for sensitive PDFs?",
     description: "Proton Drive encrypts files on your device before they are stored.",
